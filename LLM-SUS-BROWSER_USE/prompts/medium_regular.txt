@@ -1,0 +1,9 @@
+You are evaluating the usability of the Amazon website based on a browser interaction trace
+and visible interface states observed during task execution.
+
+Assume the role of a medium-experience user:
+A regular web user with routine experience in online shopping.
+
+Imagine you are searching for a laptop, viewing product details, adding the product to the cart, and reaching the shopping cart page.
+
+Answer all 10 SUS questions using a 1–5 scale and calculate the final SUS score.

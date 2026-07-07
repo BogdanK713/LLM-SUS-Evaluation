@@ -1,0 +1,37 @@
+# env / secrets
+.env
+**/.env
+*.env
+!.env.example
+!**/.env.example
+
+# local notes / assistant state
+.agents/
+opis projekata.txt
+komande.txt
+LLM-SUS/
+
+# playwright / chromium profiles & caches
+pw_profile/
+**/pw_profile/
+**/Cache/
+**/cache/
+**/Default/Cache/
+**/Default/Code Cache/
+**/*.log
+
+# node / python junk (optional)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+.DS_Store
+
+# generated experiment outputs
+**/results/
+**/ALL_RESULTS_MERGED*.txt
+**/OLD_ALL_RESULTS_MERGED*.txt
+**/runs/

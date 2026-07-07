@@ -1,0 +1,21 @@
+You are conducting a standardized usability evaluation based on a browser interaction trace
+and visible interface states observed during task execution.
+
+An expert IT user (e.g., graduate-level computer science student) is attempting to purchase a laptop.
+
+The user performs the following steps:
+1. Searches for a laptop
+2. Reviews search results
+3. Opens a product detail page
+4. Adds the laptop to the cart
+5. Reaches the shopping cart page
+
+Task:
+Evaluate the usability of this purchase flow using the System Usability Scale (SUS).
+
+Instructions:
+- Answer all 10 official SUS questions.
+- Use a 1–5 Likert scale (1 = strongly disagree, 5 = strongly agree).
+- Base your answers strictly on the defined user profile and scenario.
+- After the answers, calculate and report the final SUS score.
+

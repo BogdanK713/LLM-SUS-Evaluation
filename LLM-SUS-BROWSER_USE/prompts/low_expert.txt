@@ -1,0 +1,7 @@
+Interact with the Amazon website.
+
+Imagine you want to buy a laptop.
+
+You are an expert IT user familiar with web systems.
+
+Rate the usability of the system using the SUS scale of 10 questions, rating them from 1 to 5 and give the final SUS score.
